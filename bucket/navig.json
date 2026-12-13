@@ -1,5 +1,5 @@
 {
-  "version": "3.27.5",
+  "version": "3.33.0",
   "description": "Terminal-first agent OS: multi-host SSH, encrypted vault, MCP server, AI operator.",
   "homepage": "https://navig.run",
   "license": "Apache-2.0",
@@ -8,8 +8,8 @@
     "The desktop apps (NAVIG Anchor / NAVIG OS) are separate: they use their own runtime under %USERPROFILE%\\.navig."
   ],
   "depends": "python",
-  "url": "https://files.pythonhosted.org/packages/23/16/bf5396758b0c31ba17168d2411f88903abf437299f3475cd05b723a7a608/navig-3.27.5-py3-none-any.whl",
-  "hash": "310a20a7e2505bbfaad538d7c3947ff68be211522cbc7c9455d116c2523a999a",
+  "url": "https://files.pythonhosted.org/packages/py3/n/navig/navig-3.33.0-py3-none-any.whl",
+  "hash": "27d6a7e6326f59dbae1d5c39ff85fb0997b422ac1b18d9231c611930f68d6ebe",
   "installer": {
     "script": [
       "python -m venv \"$dir\\venv\"",
@@ -25,5 +25,12 @@
   "checkver": {
     "url": "https://pypi.org/pypi/navig/json",
     "jsonpath": "$.info.version"
+  },
+  "autoupdate": {
+    "url": "https://files.pythonhosted.org/packages/py3/n/navig/navig-$version-py3-none-any.whl",
+    "hash": {
+      "url": "https://pypi.org/pypi/navig/$version/json",
+      "jsonpath": "$.urls[?(@.packagetype == 'bdist_wheel')].digests.sha256"
+    }
   }
 }
