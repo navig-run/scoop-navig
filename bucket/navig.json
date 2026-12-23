@@ -1,5 +1,5 @@
 {
-  "version": "3.35.0",
+  "version": "3.36.0",
   "description": "Terminal-first agent OS: multi-host SSH, encrypted vault, MCP server, AI operator.",
   "homepage": "https://navig.run",
   "license": "Apache-2.0",
@@ -8,8 +8,8 @@
     "The desktop apps (NAVIG Anchor / NAVIG OS) are separate: they use their own runtime under %USERPROFILE%\\.navig."
   ],
   "depends": "python",
-  "url": "https://files.pythonhosted.org/packages/py3/n/navig/navig-3.35.0-py3-none-any.whl",
-  "hash": "d4c708753301a72406d4352641d1f65aa6a396f81937e3f4b00544917597734f",
+  "url": "https://files.pythonhosted.org/packages/py3/n/navig/navig-3.36.0-py3-none-any.whl",
+  "hash": "42e889b3db0c48f04d808d6a393fd41fdc404c75afdb20bd165732cce75d1c6e",
   "installer": {
     "script": [
       "python -m venv \"$dir\\venv\"",
